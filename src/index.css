@@ -68,11 +68,15 @@ input:focus {
   border-radius: 5px;
 }
 
-/*
-"importCSSModule": {
-    "prefix": "csm",
-    "scope": "javascript,typescript,javascriptreact",
-    "body": ["import styles from './${TM_FILENAME_BASE}.module.css'"],
-    "description": "Import CSS Module as `styles`"
-  },
-*/
+/*smaller Tablet */
+@media(max-width: 48em) {
+ html {
+  font-size: 48%;
+ }
+}
+
+@media(max-width: 30em) {
+ html {
+  font-size: 40%;
+ }
+}

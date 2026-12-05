@@ -32,3 +32,25 @@
 .product section a {
   margin-top: 2rem;
 }
+
+
+/* TABLET */
+@media(max-width: 62em) {
+  .product section {
+   grid-template-columns: 1fr;
+   
+  }
+
+  .product section img {
+    width: 75%;
+    justify-self: center;
+    order: 2
+  }
+}
+
+/* Mobiles */
+@media(max-width: 30em) {
+ html {
+  font-size: 40%;
+ }
+}
