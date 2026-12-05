@@ -68,6 +68,14 @@ input:focus {
   border-radius: 5px;
 }
 
+/* TABLET */
+@media(max-width: 62em) {
+  html {
+  font-size: 56%;
+ }
+ 
+}
+
 /*smaller Tablet */
 @media(max-width: 48em) {
  html {
@@ -75,8 +83,29 @@ input:focus {
  }
 }
 
-@media(max-width: 30em) {
+/* Mobiles */
+@media(max-width: 34em) {
  html {
-  font-size: 40%;
+  font-size: 43%;
  }
+
+ label {
+  font-size: 1.6rem;
+  font-weight: 600;
 }
+
+input,
+textarea {
+  font-family: inherit;
+  font-size: 1.4rem;
+  height: 20px;
+}
+
+input:focus {
+  outline: none;
+  background-color: #fff;
+}
+}
+
+
+/*  2  4  6  8  10  11  12  14  16  18  20  24  28  32  36  40  44  */

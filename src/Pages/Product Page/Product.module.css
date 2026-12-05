@@ -38,19 +38,17 @@
 @media(max-width: 62em) {
   .product section {
    grid-template-columns: 1fr;
-   
+   max-width: 85%;
   }
 
   .product section img {
     width: 75%;
     justify-self: center;
     order: 2
-  }
+  }  
+
+  .product h2 {
+    text-align: center;
+}
 }
 
-/* Mobiles */
-@media(max-width: 30em) {
- html {
-  font-size: 40%;
- }
-}

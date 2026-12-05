@@ -22,5 +22,7 @@
 @media(max-width: 62em) {
   .sidebar {
     height: 45%;
+    flex-basis: 45rem;
 }
 }
+

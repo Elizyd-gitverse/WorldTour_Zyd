@@ -46,3 +46,34 @@
   font-family: inherit;
   font-size: 1.2rem;
 }
+
+@media(max-width: 62em) {
+  .form {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   }
+
+   .note {
+    grid-column: 2/-1;
+    grid-row: 1/2;
+   }
+
+   .date {
+    grid-column: 1/2;
+    grid-row: 1/2;
+   }
+
+   .buttons {
+    align-items: end;
+    justify-content: space-around;
+  }
+}
+
+
+@media(max-width: 34em) {
+
+   .buttons {
+    gap: 1rem;
+    font-size: 1rem;
+  }
+}

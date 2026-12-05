@@ -74,15 +74,15 @@ function Form() {
           onChange={(e) => setCityName(e.target.value)}
           value={cityName}
         />
-        <span className={styles.flag}>{emoji}</span>
+        
       </div>
 
-      <div className={styles.row}>
+      <div className={`${styles.row} ${styles.date}`}>
         <label htmlFor="date">When did you go to {cityName}?</label>
         <DatePicker id="date" selected={date} onChange={(date) => setDate(date)} dateFormat="dd/MM/yyyy"/>
       </div>
 
-      <div className={styles.row}>
+      <div className={`${styles.row} ${styles.note}`}>
         <label htmlFor="notes">Notes about your trip to {cityName}</label>
         <textarea
           id="notes"
