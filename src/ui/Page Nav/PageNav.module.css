@@ -67,7 +67,7 @@ a.ctaLink:visited {
     justify-content: center;
     box-shadow: -10px 10px 4px 0 var(--color-brand--2);
     z-index: 1;
-    /* animation: slideDown 2s ease-in-out; */
+    animation: slideDown 1s ease-in-out;
   }
 
 }
@@ -77,9 +77,6 @@ a.ctaLink:visited {
     height: 0;
   }
 
-  50% {
-    height: 15vh;;
-  }
 
   100% {
     height: 30vh;
