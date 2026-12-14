@@ -87,7 +87,7 @@ input:focus {
 /* Mobiles */
 @media(max-width: 34em) {
  html {
-  font-size: 43%;
+  font-size: 36%;
  }
 
  label {
