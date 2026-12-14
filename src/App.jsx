@@ -28,7 +28,7 @@ const MapPage = lazy(() => import("./Pages/Map Page/MapPage"))
 export default function App() {
 
  return (
- <div className="app">
+ <div>
   <AuthContextProvider>
    <CitiesContextProvider>
     <BrowserRouter>
